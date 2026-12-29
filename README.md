@@ -14,9 +14,7 @@
 - **Timeline** — experience & education
 - **Skill bars** with animated progress
 - **Project screenshots** (auto-fetched if site URL exists)
-- **Download CV** button
 - **Back to top** button
-- **Admin panel** — secret panel (click footer 5×)
 - Fully responsive, zero dependencies
 
 ---
@@ -28,8 +26,6 @@ abolfazl-portfolio/
 ├── index.html
 ├── style.css
 ├── script.js
-├── admin.js
-├── cv.pdf           ← add your CV here
 ├── images/
 │   └── profile.png
 └── README.md
@@ -37,15 +33,6 @@ abolfazl-portfolio/
 
 ---
 
-## 🔐 Admin Panel
-
-Click the **footer 5 times quickly** → password prompt appears.
-
-Default password: `abolfazl2025`
-
-Lets you add/remove: projects (WordPress etc.), skills, bio text, change password.
-
----
 
 ## 📬 Contact
 
